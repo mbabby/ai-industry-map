@@ -101,3 +101,5 @@
 | 播客笔记｜硅谷101专访OceanBase CTO杨传辉：Agent时代数据库为何走向“湖库一体” | [阅读全文](播客笔记-硅谷101专访OceanBase-CTO杨传辉-Agent时代数据库为何走向湖库一体-1873b1ad.md) |
 | 播客笔记｜硅谷101专访亚马逊CTO Werner Vogels：反FOMO、工程权衡与Vibe Coding真相 | [阅读全文](播客笔记-硅谷101专访亚马逊CTO-Werner-Vogels-反FOMO-工程权衡与Vibe-Coding真相-e55016e3.md) |
 | Oracle（ORCL）｜高杠杆 AI 算力基建 × 多云数据库 23ai 专项研究 | [阅读全文](Oracle-ORCL-高杠杆AI算力基建与多云数据库23ai专项研究-16507748.md) |
+| 播客笔记｜WallInside：Google五篇Harness RSI论文、三巨头算力闭环与AI应用股分化 | [阅读全文](播客笔记-WallInside-Google五篇Harness-RSI论文-三巨头算力闭环与AI应用股分化-f1945699.md) |
+| 播客笔记｜硅谷101：Claude证明黎曼猜想、形式化验证与AI时代数学的边界 | [阅读全文](播客笔记-硅谷101-Claude证明黎曼猜想-形式化验证与AI时代数学的边界-7de20498.md) |

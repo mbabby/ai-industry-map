@@ -12,7 +12,7 @@
 
 ## 已有笔记与阅读用途
 
-共15个入口。表中“阅读用途”是本轮的分类与提炼，不提升原材料的证据等级；具体数据、产品版本及公司事件沿用原笔记时点，引用前仍应回查。
+共16个入口。表中“阅读用途”是本轮的分类与提炼，不提升原材料的证据等级；具体数据、产品版本及公司事件沿用原笔记时点，引用前仍应回查。
 
 | 原笔记 | 阅读用途 |
 | --- | --- |
@@ -31,6 +31,7 @@
 | [硅谷101｜Alignment 2026 圆桌：真正能干活的 Agent 卡在哪里？](../../notes/硅谷101-Alignment-2026-圆桌-真正能干活的-Agent-卡在哪里-45182b05.md) | 一线四方圆桌（CREAO / Pokee AI / Harvey / GrokBot）：95% 流量切轻量模型、云端 Harness、渐进放权与去微操交互。 |
 | [播客笔记｜硅谷101专访OceanBase CTO杨传辉：Agent时代数据库为何走向“湖库一体”](../../notes/播客笔记-硅谷101专访OceanBase-CTO杨传辉-Agent时代数据库为何走向湖库一体-1873b1ad.md) | Agent 实时决策与并行试错如何倒逼数据库走向“湖库一体”、毫秒级沙箱分支（Database Branching）、多模态混合检索与本体语义层（Ontology），以及“大模型串联＋原子交易代码守账本”的分层架构。 |
 | [播客笔记｜硅谷101专访亚马逊CTO Werner Vogels：反FOMO、工程权衡与Vibe Coding真相](../../notes/播客笔记-硅谷101专访亚马逊CTO-Werner-Vogels-反FOMO-工程权衡与Vibe-Coding真相-e55016e3.md) | 跨环节关联：对 Vibe Coding 与技能退化的警示、Kiro 规范驱动开发（Spec）、Dogwood 默认锁定 Agent 沙箱及“5 万 Agent 互验”的机器检验机器范式。 |
+| [播客笔记｜WallInside：Google五篇Harness RSI论文、三巨头算力闭环与AI应用股分化](../../notes/播客笔记-WallInside-Google五篇Harness-RSI论文-三巨头算力闭环与AI应用股分化-f1945699.md) | 拆解冻结权重下的 Harness 递归自我改进五步闭环（Dream-RSI / RRSI / Harness² / SIM / GUARD），明确“无梯度的离散代码/规则搜索”本质及其测试时高 Token 算力约束。 |
 
 ## 新增观察｜日常场景前沿模型边际递减与交付门槛上移
 
@@ -47,6 +48,13 @@
 
 - **数据库层出现 Agent 原生诉求**：Agent 7×24 实时决策与并行试错打破了传统 OLTP/OLAP 边界，倒逼数据底座具备毫秒级分支沙箱（Database Branching）、存算分离多模态存储与本体语义图谱（Ontology）；金融级准确性则依赖“大模型做界面串联＋充分测试的原子代码/Skill 操作交易库”。
 - **Agent 安全与代码验证前移**：AWS CTO 指出 Vibe Coding 若缺严格 Spec 如同赌博，生产级 Agent 需采用默认全锁定沙箱（如 Dogwood 策略引擎）并用规模化 Agent 做“机器验机器”。
+
+## 新增观察｜Harness RSI 从手工调优走向自动化 CI/CD 闭环
+
+2026-12-03｜[播客笔记｜WallInside：Google五篇Harness RSI论文、三巨头算力闭环与AI应用股分化](../../notes/播客笔记-WallInside-Google五篇Harness-RSI论文-三巨头算力闭环与AI应用股分化-f1945699.md)
+
+- **Harness 优化的本质**：不改神经网络浮点权重，而由后台优化器在离散的代码与文本空间自动修改拦截器、校验脚本、条件化规则（`IF-triggers`）、上下文拼装与搜索调度，并用评测反馈替代梯度 Loss。
+- **五步工程闭环与真实边界**：Google 2026 年 9–11 月五篇论文打通了降试错成本（Dream-RSI）、正则化防过拟合（RRSI）、无标准答案双层递归（Harness²）、跨模型研发日志（SIM）与防回退门控（GUARD）；但开放任务仍受制于 LLM 自评误判，且强模型跨代升级可能出现“旧经验负迁移”。
 
 ## 下一步知识缺口
 

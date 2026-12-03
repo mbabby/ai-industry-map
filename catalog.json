@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-02",
+  "snapshot_date": "2026-12-03",
   "topics": 10,
   "records": [
     {
@@ -535,6 +535,16 @@
     {
       "title": "Oracle（ORCL）｜高杠杆 AI 算力基建 × 多云数据库 23ai 专项研究",
       "path": "notes/Oracle-ORCL-高杠杆AI算力基建与多云数据库23ai专项研究-16507748.md",
+      "kind": "note"
+    },
+    {
+      "title": "播客笔记｜WallInside：Google五篇Harness RSI论文、三巨头算力闭环与AI应用股分化",
+      "path": "notes/播客笔记-WallInside-Google五篇Harness-RSI论文-三巨头算力闭环与AI应用股分化-f1945699.md",
+      "kind": "note"
+    },
+    {
+      "title": "播客笔记｜硅谷101：Claude证明黎曼猜想、形式化验证与AI时代数学的边界",
+      "path": "notes/播客笔记-硅谷101-Claude证明黎曼猜想-形式化验证与AI时代数学的边界-7de20498.md",
       "kind": "note"
     }
   ]
