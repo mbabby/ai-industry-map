@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-11-30",
+  "snapshot_date": "2026-12-02",
   "topics": 10,
   "records": [
     {
@@ -520,6 +520,21 @@
     {
       "title": "硅谷101｜Alignment 2026 圆桌：真正能干活的 Agent 卡在哪里？",
       "path": "notes/硅谷101-Alignment-2026-圆桌-真正能干活的-Agent-卡在哪里-45182b05.md",
+      "kind": "note"
+    },
+    {
+      "title": "播客笔记｜硅谷101专访OceanBase CTO杨传辉：Agent时代数据库为何走向“湖库一体”",
+      "path": "notes/播客笔记-硅谷101专访OceanBase-CTO杨传辉-Agent时代数据库为何走向湖库一体-1873b1ad.md",
+      "kind": "note"
+    },
+    {
+      "title": "播客笔记｜硅谷101专访亚马逊CTO Werner Vogels：反FOMO、工程权衡与Vibe Coding真相",
+      "path": "notes/播客笔记-硅谷101专访亚马逊CTO-Werner-Vogels-反FOMO-工程权衡与Vibe-Coding真相-e55016e3.md",
+      "kind": "note"
+    },
+    {
+      "title": "Oracle（ORCL）｜高杠杆 AI 算力基建 × 多云数据库 23ai 专项研究",
+      "path": "notes/Oracle-ORCL-高杠杆AI算力基建与多云数据库23ai专项研究-16507748.md",
       "kind": "note"
     }
   ]

@@ -1,5 +1,11 @@
 # 更新日志
 
+## 2026-12-02 · 增量补充
+
+- 新增 3 份深度整理与专项研究笔记（[播客笔记｜硅谷101专访OceanBase CTO杨传辉：Agent时代数据库为何走向“湖库一体”](notes/播客笔记-硅谷101专访OceanBase-CTO杨传辉-Agent时代数据库为何走向湖库一体-1873b1ad.md)、[播客笔记｜硅谷101专访亚马逊CTO Werner Vogels：反FOMO、工程权衡与Vibe Coding真相](notes/播客笔记-硅谷101专访亚马逊CTO-Werner-Vogels-反FOMO-工程权衡与Vibe-Coding真相-e55016e3.md)、[Oracle（ORCL）｜高杠杆 AI 算力基建 × 多云数据库 23ai 专项研究](notes/Oracle-ORCL-高杠杆AI算力基建与多云数据库23ai专项研究-16507748.md)）。
+- 同步更新“电力、数据中心与云”“Agent与基础软件”“产业竞争、资本与治理”三个板块入口及新增观察，并更新 `notes/README.md`、`README.md` 与 `catalog.json` 索引。
+- 公开版本已完成脱敏（移除私人工作区链接与个人投资规则条款）与本地链接/JSON 校验。
+
 ## 2026-11-30 · 增量补充
 
 - 新增 2 份播客深度整理笔记（[张小珺商业访谈录 158｜沈驿康 2026 复盘](notes/张小珺商业访谈录-158-沈驿康-2026-复盘-xAI-内幕-RSI-持续学习与预训练白盒-ac0cbdf1.md)、[硅谷101｜Alignment 2026 圆桌：真正能干活的 Agent 卡在哪里？](notes/硅谷101-Alignment-2026-圆桌-真正能干活的-Agent-卡在哪里-45182b05.md)）。

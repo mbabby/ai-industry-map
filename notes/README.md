@@ -98,3 +98,6 @@
 | 扎克伯格的 AI 世界观与 Muse｜个人赋能、超级入口与分配权 | [阅读全文](扎克伯格的-AI-世界观与-Muse-个人赋能-超级入口与分配权-71d1b8cb.md) |
 | 张小珺商业访谈录 158｜沈驿康 2026 复盘：xAI 内幕、RSI、持续学习与预训练白盒 | [阅读全文](张小珺商业访谈录-158-沈驿康-2026-复盘-xAI-内幕-RSI-持续学习与预训练白盒-ac0cbdf1.md) |
 | 硅谷101｜Alignment 2026 圆桌：真正能干活的 Agent 卡在哪里？ | [阅读全文](硅谷101-Alignment-2026-圆桌-真正能干活的-Agent-卡在哪里-45182b05.md) |
+| 播客笔记｜硅谷101专访OceanBase CTO杨传辉：Agent时代数据库为何走向“湖库一体” | [阅读全文](播客笔记-硅谷101专访OceanBase-CTO杨传辉-Agent时代数据库为何走向湖库一体-1873b1ad.md) |
+| 播客笔记｜硅谷101专访亚马逊CTO Werner Vogels：反FOMO、工程权衡与Vibe Coding真相 | [阅读全文](播客笔记-硅谷101专访亚马逊CTO-Werner-Vogels-反FOMO-工程权衡与Vibe-Coding真相-e55016e3.md) |
+| Oracle（ORCL）｜高杠杆 AI 算力基建 × 多云数据库 23ai 专项研究 | [阅读全文](Oracle-ORCL-高杠杆AI算力基建与多云数据库23ai专项研究-16507748.md) |
