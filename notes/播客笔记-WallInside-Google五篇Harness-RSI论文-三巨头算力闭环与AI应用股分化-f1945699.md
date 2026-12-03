@@ -1,3 +1,12 @@
+---
+date: 2026-12-03
+type: 播客
+primary_topic: 06-agents-software
+cross_topics: [07-applications-delivery, 10-capital-competition-governance]
+companies: [Google, Anthropic, OpenAI, Palantir, AppLovin, Snowflake, ServiceNow, Salesforce]
+summary: 拆解冻结权重下的 Harness 递归自我改进五步闭环（Dream-RSI / RRSI / Harness² / SIM / GUARD），明确“无梯度的离散代码/规则搜索”本质及其测试时高 Token 算力约束。
+---
+
 # 播客笔记｜WallInside：Google五篇Harness RSI论文、三巨头算力闭环与AI应用股分化
 
 记录日期：2026-12-03。来源：WallInside 播客英文转写字幕，以及 2026-12-02 至 12-03 围绕 Google 研究进展、RSI（递归自我改进）、三巨头算力闭环与泛 AI 应用股财报的延伸核查与讨论。文中涉及的 5 篇论文名称、arXiv 编号及 2026 Q3–Q4 公开财报/行业数据已结合公开资料核对，转写稿中的 ASR 错词（如 `OptFormer`→Dream-RSI、`SRM`→SIM、`G / FT drift`→GUARD / Drift Gauntlet）已校正。

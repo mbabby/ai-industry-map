@@ -1,3 +1,12 @@
+---
+date: 2026-12-03
+type: 播客
+primary_topic: 04-models-open-source
+cross_topics: [10-capital-competition-governance]
+companies: [Anthropic, OpenAI, Google]
+summary: 以 Claude + Lean 证明黎曼猜想（1700 万行→7.6 万行，过 6 检查器）为样本，拆解硬验证器如何拉平长程误差衰减，以及“机器证明”与“人类理解”解耦后的科研边界。
+---
+
 # 播客笔记｜硅谷101：Claude证明黎曼猜想、形式化验证与AI时代数学的边界
 
 记录日期：2026-12-03。来源：《硅谷101》（Yiwen 主持，嘉宾：斯坦福数学 PhD 刘抒睿、圣母大学数学哲学/逻辑 PhD Li Yuanshan、Google DeepMind RSI 研究员 Lin Tian，录制于 2026-11-24）播客文字稿，并补充截至 2026-12-03 的社区最新核验进展。

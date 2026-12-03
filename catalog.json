@@ -1,6 +1,8 @@
 {
   "snapshot_date": "2026-12-03",
   "topics": 10,
+  "companies": 8,
+  "notes": 99,
   "records": [
     {
       "title": "计算、存储与制造｜芯片如何形成可用算力",
@@ -51,6 +53,46 @@
       "title": "产业竞争、资本与治理｜价值由谁留下",
       "path": "topics/10-capital-competition-governance/README.md",
       "kind": "topic"
+    },
+    {
+      "title": "公司雷达｜Amazon / AWS",
+      "path": "companies/amazon-aws.md",
+      "kind": "company"
+    },
+    {
+      "title": "公司雷达｜Anthropic",
+      "path": "companies/anthropic.md",
+      "kind": "company"
+    },
+    {
+      "title": "公司雷达｜Google / Alphabet",
+      "path": "companies/google-alphabet.md",
+      "kind": "company"
+    },
+    {
+      "title": "公司雷达｜NVIDIA / 英伟达",
+      "path": "companies/nvidia.md",
+      "kind": "company"
+    },
+    {
+      "title": "公司雷达｜OpenAI",
+      "path": "companies/openai.md",
+      "kind": "company"
+    },
+    {
+      "title": "公司雷达｜Oracle",
+      "path": "companies/oracle.md",
+      "kind": "company"
+    },
+    {
+      "title": "公司雷达｜Palantir",
+      "path": "companies/palantir.md",
+      "kind": "company"
+    },
+    {
+      "title": "公司雷达｜Snowflake",
+      "path": "companies/snowflake.md",
+      "kind": "company"
     },
     {
       "title": "挑战 GPU、绕过 HBM：Cerebras 与晶圆级芯片",

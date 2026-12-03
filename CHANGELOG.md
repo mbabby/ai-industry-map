@@ -1,10 +1,11 @@
 # 更新日志
 
-## 2026-12-03 · 增量补充
+## 2026-12-03 · 架构升级与增量补充
 
-- 新增 2 份播客深度整理与行业延伸笔记（[播客笔记｜WallInside：Google五篇Harness RSI论文、三巨头算力闭环与AI应用股分化](notes/播客笔记-WallInside-Google五篇Harness-RSI论文-三巨头算力闭环与AI应用股分化-f1945699.md)、[播客笔记｜硅谷101：Claude证明黎曼猜想、形式化验证与AI时代数学的边界](notes/播客笔记-硅谷101-Claude证明黎曼猜想-形式化验证与AI时代数学的边界-7de20498.md)）。
-- 同步更新“模型研发与开源”“Agent与基础软件”“应用与行业交付”“产业竞争、资本与治理”四个板块入口及新增观察，并更新 `notes/README.md`、`README.md` 与 `catalog.json` 索引。
-- 公开版本已完成脱敏（移除私人工作区链接）与本地链接/JSON 校验。
+- **P0 自动化引擎**：新增 `scripts/build_map.py`（零第三方依赖）与 YAML frontmatter 模板（`templates/note.md`、`templates/company.md`），实现板块入口、计数、`catalog.json`、公司反向关联与断链/隐私脱敏的一键构建与校验。
+- **P1 活结论与公司横向雷达**：新建 `companies/` 核心公司雷达（首批建档 Google / Anthropic / OpenAI / NVIDIA / Oracle / Snowflake / Palantir / Amazon 8 家核心标的，自动挂载全库关联笔记）；将“模型研发与开源”“Agent与基础软件”“应用与行业交付”“产业竞争、资本与治理”四个重点板块重构为“当前核心判断 + 证伪线 + 折叠历史观察”。
+- **P2 双端分工边界**：在 `AGENTS.md` 与 `README.md` 中明确 GitHub 作为公开图谱唯一结构化主源，Notion 专注原始输入库与私人投资决策规则，消除双端手工同步与计数漂移。
+- **增量笔记**：新增 2 份播客深度整理与行业延伸笔记（[播客笔记｜WallInside：Google五篇Harness RSI论文、三巨头算力闭环与AI应用股分化](notes/播客笔记-WallInside-Google五篇Harness-RSI论文-三巨头算力闭环与AI应用股分化-f1945699.md)、[播客笔记｜硅谷101：Claude证明黎曼猜想、形式化验证与AI时代数学的边界](notes/播客笔记-硅谷101-Claude证明黎曼猜想-形式化验证与AI时代数学的边界-7de20498.md)）。
 
 ## 2026-12-02 · 增量补充
 
