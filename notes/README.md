@@ -103,3 +103,4 @@
 | Oracle（ORCL）｜高杠杆 AI 算力基建 × 多云数据库 23ai 专项研究 | [阅读全文](Oracle-ORCL-高杠杆AI算力基建与多云数据库23ai专项研究-16507748.md) |
 | 播客笔记｜WallInside：Google五篇Harness RSI论文、三巨头算力闭环与AI应用股分化 | [阅读全文](播客笔记-WallInside-Google五篇Harness-RSI论文-三巨头算力闭环与AI应用股分化-f1945699.md) |
 | 播客笔记｜硅谷101：Claude证明黎曼猜想、形式化验证与AI时代数学的边界 | [阅读全文](播客笔记-硅谷101-Claude证明黎曼猜想-形式化验证与AI时代数学的边界-7de20498.md) |
+| 圆桌笔记｜北美 Physical AI 一线真话：数据金字塔、WAM 算账、触觉锁定与硬件大出清 | [阅读全文](圆桌笔记-北美Physical-AI一线真话-数据金字塔-WAM算账-触觉锁定与硬件大出清-4f9ff2bd.md) |

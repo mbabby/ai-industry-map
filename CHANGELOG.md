@@ -7,6 +7,12 @@
 - **P2 双端分工边界**：在 `AGENTS.md` 与 `README.md` 中明确 GitHub 作为公开图谱唯一结构化主源，Notion 专注原始输入库与私人投资决策规则，消除双端手工同步与计数漂移。
 - **增量笔记**：新增 2 份播客深度整理与行业延伸笔记（[播客笔记｜WallInside：Google五篇Harness RSI论文、三巨头算力闭环与AI应用股分化](notes/播客笔记-WallInside-Google五篇Harness-RSI论文-三巨头算力闭环与AI应用股分化-f1945699.md)、[播客笔记｜硅谷101：Claude证明黎曼猜想、形式化验证与AI时代数学的边界](notes/播客笔记-硅谷101-Claude证明黎曼猜想-形式化验证与AI时代数学的边界-7de20498.md)）。
 
+## 2026-12-03 · 增量补充
+
+- 新增 1 份北美具身智能一线专家圆桌笔记（[圆桌笔记｜北美 Physical AI 一线真话：数据金字塔、WAM 算账、触觉锁定与硬件大出清](notes/圆桌笔记-北美Physical-AI一线真话-数据金字塔-WAM算账-触觉锁定与硬件大出清-4f9ff2bd.md)）。
+- 同步更新“具身智能与机器人”板块入口及新增观察，并更新 `notes/README.md`、`README.md` 与 `catalog.json` 索引。
+- 公开版本已完成脱敏与本地链接/JSON 校验。
+
 ## 2026-12-02 · 增量补充
 
 - 新增 3 份深度整理与专项研究笔记（[播客笔记｜硅谷101专访OceanBase CTO杨传辉：Agent时代数据库为何走向“湖库一体”](notes/播客笔记-硅谷101专访OceanBase-CTO杨传辉-Agent时代数据库为何走向湖库一体-1873b1ad.md)、[播客笔记｜硅谷101专访亚马逊CTO Werner Vogels：反FOMO、工程权衡与Vibe Coding真相](notes/播客笔记-硅谷101专访亚马逊CTO-Werner-Vogels-反FOMO-工程权衡与Vibe-Coding真相-e55016e3.md)、[Oracle（ORCL）｜高杠杆 AI 算力基建 × 多云数据库 23ai 专项研究](notes/Oracle-ORCL-高杠杆AI算力基建与多云数据库23ai专项研究-16507748.md)）。
