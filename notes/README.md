@@ -104,3 +104,4 @@
 | 播客笔记｜WallInside：Google五篇Harness RSI论文、三巨头算力闭环与AI应用股分化 | [阅读全文](播客笔记-WallInside-Google五篇Harness-RSI论文-三巨头算力闭环与AI应用股分化-f1945699.md) |
 | 播客笔记｜硅谷101：Claude证明黎曼猜想、形式化验证与AI时代数学的边界 | [阅读全文](播客笔记-硅谷101-Claude证明黎曼猜想-形式化验证与AI时代数学的边界-7de20498.md) |
 | 圆桌笔记｜北美 Physical AI 一线真话：数据金字塔、WAM 算账、触觉锁定与硬件大出清 | [阅读全文](圆桌笔记-北美Physical-AI一线真话-数据金字塔-WAM算账-触觉锁定与硬件大出清-4f9ff2bd.md) |
+| 听证会研究｜黄仁勋参院 4 小时拷问：芯片走私、11 天复职、治理陷阱与政治经济学 | [阅读全文](2026-12-04-jensen-huang-senate-hearing-nvidia-governance.md) |

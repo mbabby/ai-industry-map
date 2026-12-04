@@ -1,8 +1,8 @@
 {
-  "snapshot_date": "2026-12-03",
+  "snapshot_date": "2026-12-04",
   "topics": 10,
   "companies": 8,
-  "notes": 99,
+  "notes": 101,
   "records": [
     {
       "title": "计算、存储与制造｜芯片如何形成可用算力",
@@ -592,6 +592,11 @@
     {
       "title": "圆桌笔记｜北美 Physical AI 一线真话：数据金字塔、WAM 算账、触觉锁定与硬件大出清",
       "path": "notes/圆桌笔记-北美Physical-AI一线真话-数据金字塔-WAM算账-触觉锁定与硬件大出清-4f9ff2bd.md",
+      "kind": "note"
+    },
+    {
+      "title": "听证会研究｜黄仁勋参院 4 小时拷问：芯片走私、11 天复职、治理陷阱与政治经济学",
+      "path": "notes/2026-12-04-jensen-huang-senate-hearing-nvidia-governance.md",
       "kind": "note"
     }
   ]
