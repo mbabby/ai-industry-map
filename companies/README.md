@@ -10,8 +10,8 @@
 | --- | --- | --- | --- | --- | --- |
 | [Amazon / AWS](amazon-aws.md) | AMZN | 电力、数据中心与云 · Agent 基础设施 | 全球公有云龙头，押注自研 Trainium 芯片、多模型托管（Bedrock）与生产级安全沙箱 | 1 篇 | 2026-12-03 |
 | [Anthropic](anthropic.md) | 已上市（2026.11 IPO） | 模型研发 · 编程 Agent · 企业级 AI | 高毛利企业级与软件工程 AI 霸主，形式化验证与长程推理标杆 | 6 篇 | 2026-12-03 |
-| [Google / Alphabet](google-alphabet.md) | GOOGL | 芯片算力 · 模型研发 · 云与 Agent 闭环 | 唯一打通自研 TPU、云基建、前沿模型、Harness 治理与十亿级分发的全栈闭环玩家 | 5 篇 | 2026-12-03 |
-| [NVIDIA / 英伟达](nvidia.md) | NVDA | 计算、存储与制造 · 互连生态 | AI 训练与通用 GPU 算力绝对霸主，正面对 ASIC/TPU 分流与客户融资质量检验 | 6 篇 | 2026-12-04 |
+| [Google / Alphabet](google-alphabet.md) | GOOGL | 芯片算力 · 模型研发 · 云与 Agent 闭环 | 唯一打通自研 TPU、云基建、前沿模型、Harness 治理与十亿级分发的全栈闭环玩家 | 6 篇 | 2026-12-03 |
+| [NVIDIA / 英伟达](nvidia.md) | NVDA | 计算、存储与制造 · 互连生态 | AI 训练与通用 GPU 算力绝对霸主，正面对 ASIC/TPU 分流与客户融资质量检验 | 7 篇 | 2026-12-04 |
 | [OpenAI](openai.md) | 未上市 | 模型研发 · C 端超级入口 · 自动化研究代理 | 全球第一 C 端 AI 国民级入口与前沿推理先驱，正处算力成本与商业模式重塑期 | 4 篇 | 2026-12-03 |
 | [Oracle](oracle.md) | ORCL | 电力、数据中心与云 · 企业级数据库 | “存量核心账本多云收租（Database 23ai）× 高杠杆重资产 AI 算力基建（OCI）”混合体 | 1 篇 | 2026-12-03 |
 | [Palantir](palantir.md) | PLTR | 应用与行业交付 · Agent 本体与数据操作系统 | 企业级 AI 操作系统与本体论（Ontology）标杆，应用层业绩全面爆发龙头 | 1 篇 | 2026-12-03 |

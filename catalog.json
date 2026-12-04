@@ -2,7 +2,7 @@
   "snapshot_date": "2026-12-04",
   "topics": 10,
   "companies": 8,
-  "notes": 101,
+  "notes": 102,
   "records": [
     {
       "title": "计算、存储与制造｜芯片如何形成可用算力",
@@ -597,6 +597,11 @@
     {
       "title": "听证会研究｜黄仁勋参院 4 小时拷问：芯片走私、11 天复职、治理陷阱与政治经济学",
       "path": "notes/2026-12-04-jensen-huang-senate-hearing-nvidia-governance.md",
+      "kind": "note"
+    },
+    {
+      "title": "技术笔记｜SK海力士与SanDisk的HBF（高带宽闪存）：架构定位、OCP标准与推理存储边界",
+      "path": "notes/技术笔记-SK海力士与SanDisk的HBF高带宽闪存-架构定位-OCP标准与推理存储边界-4a5a24e3.md",
       "kind": "note"
     }
   ]

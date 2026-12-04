@@ -1,5 +1,10 @@
 # 更新日志
 
+## 2026-12-04 · 增量补充
+
+- 新增 1 份技术笔记（[技术笔记｜SK海力士与SanDisk的HBF（高带宽闪存）：架构定位、OCP标准与推理存储边界](notes/技术笔记-SK海力士与SanDisk的HBF高带宽闪存-架构定位-OCP标准与推理存储边界-4a5a24e3.md)），主入“计算、存储与制造”板块。
+- 通过 `python3 scripts/build_map.py` 自动更新板块入口与计数、`companies/` 反向关联、`notes/README.md`、`catalog.json` 并完成全量校验。
+
 ## 2026-12-03 · 架构升级与增量补充
 
 - **P0 自动化引擎**：新增 `scripts/build_map.py`（零第三方依赖）与 YAML frontmatter 模板（`templates/note.md`、`templates/company.md`），实现板块入口、计数、`catalog.json`、公司反向关联与断链/隐私脱敏的一键构建与校验。

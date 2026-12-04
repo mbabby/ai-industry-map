@@ -45,4 +45,5 @@ NVIDIA 通过 GPU 硬件迭代、NVLink/高速互连与 CUDA 软件生态构建�
 - [AI应用与英伟达财报：基础设施先赚钱，应用层正在追赶](../notes/AI应用与英伟达财报-基础设施先赚钱-应用层正在追赶-1d9ab209.md)
 - [《公司进化论》｜买—抢—锁—换：英伟达与腾讯的成长选择](../notes/公司进化论-买-抢-锁-换-英伟达与腾讯的成长选择-ebe4c3a6.md)
 - [听证会研究｜黄仁勋参院 4 小时拷问：芯片走私、11 天复职、治理陷阱与政治经济学](../notes/2026-12-04-jensen-huang-senate-hearing-nvidia-governance.md)
+- [技术笔记｜SK海力士与SanDisk的HBF（高带宽闪存）：架构定位、OCP标准与推理存储边界](../notes/技术笔记-SK海力士与SanDisk的HBF高带宽闪存-架构定位-OCP标准与推理存储边界-4a5a24e3.md)
 <!-- AUTO-BACKLINKS-END -->

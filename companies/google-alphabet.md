@@ -41,4 +41,5 @@ Google 在 AI 产业链中具备罕见的**全栈垂直整合优势**：自研 T
 - [AI巨头Q2财报：四家公司情景排序与谷歌投资逻辑](../notes/AI巨头Q2财报-四家公司情景排序与谷歌投资逻辑-929cfd5d.md)
 - [播客笔记｜WallInside：Google五篇Harness RSI论文、三巨头算力闭环与AI应用股分化](../notes/播客笔记-WallInside-Google五篇Harness-RSI论文-三巨头算力闭环与AI应用股分化-f1945699.md)
 - [播客笔记｜硅谷101：Claude证明黎曼猜想、形式化验证与AI时代数学的边界](../notes/播客笔记-硅谷101-Claude证明黎曼猜想-形式化验证与AI时代数学的边界-7de20498.md)
+- [技术笔记｜SK海力士与SanDisk的HBF（高带宽闪存）：架构定位、OCP标准与推理存储边界](../notes/技术笔记-SK海力士与SanDisk的HBF高带宽闪存-架构定位-OCP标准与推理存储边界-4a5a24e3.md)
 <!-- AUTO-BACKLINKS-END -->
