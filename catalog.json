@@ -1,8 +1,8 @@
 {
-  "snapshot_date": "2026-12-04",
+  "snapshot_date": "2026-12-05",
   "topics": 10,
   "companies": 8,
-  "notes": 102,
+  "notes": 103,
   "records": [
     {
       "title": "计算、存储与制造｜芯片如何形成可用算力",
@@ -602,6 +602,11 @@
     {
       "title": "技术笔记｜SK海力士与SanDisk的HBF（高带宽闪存）：架构定位、OCP标准与推理存储边界",
       "path": "notes/技术笔记-SK海力士与SanDisk的HBF高带宽闪存-架构定位-OCP标准与推理存储边界-4a5a24e3.md",
+      "kind": "note"
+    },
+    {
+      "title": "访谈笔记｜硅谷坐标专访张嘉恒：Anthropic 论文、后量子迁移、密码敏捷性与 AI 安全",
+      "path": "notes/2026-12-05-zhang-jiaheng-ai-cryptography-pqc-security.md",
       "kind": "note"
     }
   ]

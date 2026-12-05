@@ -106,3 +106,4 @@
 | 圆桌笔记｜北美 Physical AI 一线真话：数据金字塔、WAM 算账、触觉锁定与硬件大出清 | [阅读全文](圆桌笔记-北美Physical-AI一线真话-数据金字塔-WAM算账-触觉锁定与硬件大出清-4f9ff2bd.md) |
 | 听证会研究｜黄仁勋参院 4 小时拷问：芯片走私、11 天复职、治理陷阱与政治经济学 | [阅读全文](2026-12-04-jensen-huang-senate-hearing-nvidia-governance.md) |
 | 技术笔记｜SK海力士与SanDisk的HBF（高带宽闪存）：架构定位、OCP标准与推理存储边界 | [阅读全文](技术笔记-SK海力士与SanDisk的HBF高带宽闪存-架构定位-OCP标准与推理存储边界-4a5a24e3.md) |
+| 访谈笔记｜硅谷坐标专访张嘉恒：Anthropic 论文、后量子迁移、密码敏捷性与 AI 安全 | [阅读全文](2026-12-05-zhang-jiaheng-ai-cryptography-pqc-security.md) |

@@ -40,4 +40,5 @@ OpenAI 拥有全球最强的 C 端 AI 品牌心智（ChatGPT）与第一梯队�
 - [OpenAI暂停前沿模型训练：Hugging Face越权事件与“安全税”](../notes/OpenAI暂停前沿模型训练-Hugging-Face越权事件与-安全税-e40678ad.md)
 - [播客笔记｜WallInside：Google五篇Harness RSI论文、三巨头算力闭环与AI应用股分化](../notes/播客笔记-WallInside-Google五篇Harness-RSI论文-三巨头算力闭环与AI应用股分化-f1945699.md)
 - [播客笔记｜硅谷101：Claude证明黎曼猜想、形式化验证与AI时代数学的边界](../notes/播客笔记-硅谷101-Claude证明黎曼猜想-形式化验证与AI时代数学的边界-7de20498.md)
+- [访谈笔记｜硅谷坐标专访张嘉恒：Anthropic 论文、后量子迁移、密码敏捷性与 AI 安全](../notes/2026-12-05-zhang-jiaheng-ai-cryptography-pqc-security.md)
 <!-- AUTO-BACKLINKS-END -->

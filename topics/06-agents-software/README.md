@@ -23,7 +23,7 @@
 
 ## 已有笔记与阅读用途
 
-共16个入口。表中“阅读用途”是本轮的分类与提炼，不提升原材料的证据等级；具体数据、产品版本及公司事件沿用原笔记时点，引用前仍应回查。
+共17个入口。表中“阅读用途”是本轮的分类与提炼，不提升原材料的证据等级；具体数据、产品版本及公司事件沿用原笔记时点，引用前仍应回查。
 
 | 原笔记 | 阅读用途 |
 | --- | --- |
@@ -43,6 +43,7 @@
 | [播客笔记｜硅谷101专访OceanBase CTO杨传辉：Agent时代数据库为何走向“湖库一体”](../../notes/播客笔记-硅谷101专访OceanBase-CTO杨传辉-Agent时代数据库为何走向湖库一体-1873b1ad.md) | Agent 实时决策与并行试错如何倒逼数据库走向“湖库一体”、毫秒级沙箱分支（Database Branching）、多模态混合检索与本体语义层（Ontology），以及“大模型串联＋原子交易代码守账本”的分层架构。 |
 | [播客笔记｜硅谷101专访亚马逊CTO Werner Vogels：反FOMO、工程权衡与Vibe Coding真相](../../notes/播客笔记-硅谷101专访亚马逊CTO-Werner-Vogels-反FOMO-工程权衡与Vibe-Coding真相-e55016e3.md) | 跨环节关联：对 Vibe Coding 与技能退化的警示、Kiro 规范驱动开发（Spec）、Dogwood 默认锁定 Agent 沙箱及“5 万 Agent 互验”的机器检验机器范式。 |
 | [播客笔记｜WallInside：Google五篇Harness RSI论文、三巨头算力闭环与AI应用股分化](../../notes/播客笔记-WallInside-Google五篇Harness-RSI论文-三巨头算力闭环与AI应用股分化-f1945699.md) | 拆解冻结权重下的 Harness 递归自我改进五步闭环（Dream-RSI / RRSI / Harness² / SIM / GUARD），明确“无梯度的离散代码/规则搜索”本质及其测试时高 Token 算力约束。 |
+| [访谈笔记｜硅谷坐标专访张嘉恒：Anthropic 论文、后量子迁移、密码敏捷性与 AI 安全](../../notes/2026-12-05-zhang-jiaheng-ai-cryptography-pqc-security.md) | NUS 密码学学者张嘉恒解读 2026-11-30 Anthropic Claude 结构化格量子攻击论文：剖析 AI 数学爆破如何加速后量子迁移、密码敏捷性基建机会、链上老地址死局、Cybersecurity > Coding 及 AI Agent 可验证安全。 |
 
 <details>
 <summary>历史阶段性观察归档（2026-11-30 ～ 2026-12-03）</summary>
