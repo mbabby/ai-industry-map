@@ -35,4 +35,5 @@ Oracle 并非轻资产 AI 数据库成长股：它一方面将支持向量/图�
 
 <!-- AUTO-BACKLINKS-START -->
 - [Oracle（ORCL）｜高杠杆 AI 算力基建 × 多云数据库 23ai 专项研究](../notes/Oracle-ORCL-高杠杆AI算力基建与多云数据库23ai专项研究-16507748.md)
+- [研判笔记｜后量子加密（PQC）硬件换机潮证伪与 2026 年底半导体周期观察](../notes/2026-12-08-pqc-hardware-cycle-and-semiconductor-bottom-analysis.md)
 <!-- AUTO-BACKLINKS-END -->

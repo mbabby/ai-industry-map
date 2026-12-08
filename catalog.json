@@ -1,8 +1,8 @@
 {
-  "snapshot_date": "2026-12-05",
+  "snapshot_date": "2026-12-08",
   "topics": 10,
   "companies": 8,
-  "notes": 103,
+  "notes": 105,
   "records": [
     {
       "title": "计算、存储与制造｜芯片如何形成可用算力",
@@ -607,6 +607,16 @@
     {
       "title": "访谈笔记｜硅谷坐标专访张嘉恒：Anthropic 论文、后量子迁移、密码敏捷性与 AI 安全",
       "path": "notes/2026-12-05-zhang-jiaheng-ai-cryptography-pqc-security.md",
+      "kind": "note"
+    },
+    {
+      "title": "研判笔记｜后量子加密（PQC）硬件换机潮证伪与 2026 年底半导体周期观察",
+      "path": "notes/2026-12-08-pqc-hardware-cycle-and-semiconductor-bottom-analysis.md",
+      "kind": "note"
+    },
+    {
+      "title": "播客笔记｜硅谷 101：AI 密码学真相、模型反监控伪装、Agentic Security 与人类认知自主权",
+      "path": "notes/2026-12-08-sv101-ai-safety-cryptography-agentic-security.md",
       "kind": "note"
     }
   ]

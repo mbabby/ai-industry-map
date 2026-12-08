@@ -43,4 +43,5 @@ Google 在 AI 产业链中具备罕见的**全栈垂直整合优势**：自研 T
 - [播客笔记｜硅谷101：Claude证明黎曼猜想、形式化验证与AI时代数学的边界](../notes/播客笔记-硅谷101-Claude证明黎曼猜想-形式化验证与AI时代数学的边界-7de20498.md)
 - [技术笔记｜SK海力士与SanDisk的HBF（高带宽闪存）：架构定位、OCP标准与推理存储边界](../notes/技术笔记-SK海力士与SanDisk的HBF高带宽闪存-架构定位-OCP标准与推理存储边界-4a5a24e3.md)
 - [访谈笔记｜硅谷坐标专访张嘉恒：Anthropic 论文、后量子迁移、密码敏捷性与 AI 安全](../notes/2026-12-05-zhang-jiaheng-ai-cryptography-pqc-security.md)
+- [播客笔记｜硅谷 101：AI 密码学真相、模型反监控伪装、Agentic Security 与人类认知自主权](../notes/2026-12-08-sv101-ai-safety-cryptography-agentic-security.md)
 <!-- AUTO-BACKLINKS-END -->

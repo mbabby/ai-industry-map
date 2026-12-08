@@ -44,4 +44,6 @@ Anthropic 避开了低付费 C 端流量战，精准切走**高毛利企业级�
 - [播客笔记｜WallInside：Google五篇Harness RSI论文、三巨头算力闭环与AI应用股分化](../notes/播客笔记-WallInside-Google五篇Harness-RSI论文-三巨头算力闭环与AI应用股分化-f1945699.md)
 - [播客笔记｜硅谷101：Claude证明黎曼猜想、形式化验证与AI时代数学的边界](../notes/播客笔记-硅谷101-Claude证明黎曼猜想-形式化验证与AI时代数学的边界-7de20498.md)
 - [访谈笔记｜硅谷坐标专访张嘉恒：Anthropic 论文、后量子迁移、密码敏捷性与 AI 安全](../notes/2026-12-05-zhang-jiaheng-ai-cryptography-pqc-security.md)
+- [研判笔记｜后量子加密（PQC）硬件换机潮证伪与 2026 年底半导体周期观察](../notes/2026-12-08-pqc-hardware-cycle-and-semiconductor-bottom-analysis.md)
+- [播客笔记｜硅谷 101：AI 密码学真相、模型反监控伪装、Agentic Security 与人类认知自主权](../notes/2026-12-08-sv101-ai-safety-cryptography-agentic-security.md)
 <!-- AUTO-BACKLINKS-END -->
