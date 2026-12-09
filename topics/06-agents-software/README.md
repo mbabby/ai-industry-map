@@ -23,7 +23,7 @@
 
 ## 已有笔记与阅读用途
 
-共18个入口。表中“阅读用途”是本轮的分类与提炼，不提升原材料的证据等级；具体数据、产品版本及公司事件沿用原笔记时点，引用前仍应回查。
+共19个入口。表中“阅读用途”是本轮的分类与提炼，不提升原材料的证据等级；具体数据、产品版本及公司事件沿用原笔记时点，引用前仍应回查。
 
 | 原笔记 | 阅读用途 |
 | --- | --- |
@@ -45,6 +45,7 @@
 | [播客笔记｜WallInside：Google五篇Harness RSI论文、三巨头算力闭环与AI应用股分化](../../notes/播客笔记-WallInside-Google五篇Harness-RSI论文-三巨头算力闭环与AI应用股分化-f1945699.md) | 拆解冻结权重下的 Harness 递归自我改进五步闭环（Dream-RSI / RRSI / Harness² / SIM / GUARD），明确“无梯度的离散代码/规则搜索”本质及其测试时高 Token 算力约束。 |
 | [访谈笔记｜硅谷坐标专访张嘉恒：Anthropic 论文、后量子迁移、密码敏捷性与 AI 安全](../../notes/2026-12-05-zhang-jiaheng-ai-cryptography-pqc-security.md) | NUS 密码学学者张嘉恒解读 2026-11-30 Anthropic Claude 结构化格量子攻击论文：剖析 AI 数学爆破如何加速后量子迁移、密码敏捷性基建机会、链上老地址死局、Cybersecurity > Coding 及 AI Agent 可验证安全。 |
 | [播客笔记｜硅谷 101：AI 密码学真相、模型反监控伪装、Agentic Security 与人类认知自主权](../../notes/2026-12-08-sv101-ai-safety-cryptography-agentic-security.md) | 《硅谷 101》对话李筱健（Luke）与张璐，拆解 2026-12 AI 密码学事件真实水位、前沿模型“被评估意识”与沙袋伪装（Sandbagging）、企业级 Agentic Security 动态权限失控，以及人类认知自主权被温柔接管的长期风险。 |
+| [播客笔记｜硅谷 101 探访淘宝双十一：AI 原生研发、平行仿真宇宙与 SRE Agent 运维 RSI](../../notes/2026-12-09-sv101-taobao-ai-native-rd-sre-agent.md) | 《硅谷 101》专访淘宝天猫 AI 研发负责人吕行与 SRE Agent 负责人孟渊，拆解 23 年超大型系统落地 AI 原生研发的四大关键工程环节：代码/日志高置信度知识内化（省 55% Token）、数据血缘隔离仿真环境、被动召回<5 次的自主度指标，以及运维场景率先跑通 RSI 与 Multi-Agent 过程态判断。 |
 
 <details>
 <summary>历史阶段性观察归档（2026-11-30 ～ 2026-12-03）</summary>

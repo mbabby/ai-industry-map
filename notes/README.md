@@ -109,3 +109,4 @@
 | 访谈笔记｜硅谷坐标专访张嘉恒：Anthropic 论文、后量子迁移、密码敏捷性与 AI 安全 | [阅读全文](2026-12-05-zhang-jiaheng-ai-cryptography-pqc-security.md) |
 | 研判笔记｜后量子加密（PQC）硬件换机潮证伪与 2026 年底半导体周期观察 | [阅读全文](2026-12-08-pqc-hardware-cycle-and-semiconductor-bottom-analysis.md) |
 | 播客笔记｜硅谷 101：AI 密码学真相、模型反监控伪装、Agentic Security 与人类认知自主权 | [阅读全文](2026-12-08-sv101-ai-safety-cryptography-agentic-security.md) |
+| 播客笔记｜硅谷 101 探访淘宝双十一：AI 原生研发、平行仿真宇宙与 SRE Agent 运维 RSI | [阅读全文](2026-12-09-sv101-taobao-ai-native-rd-sre-agent.md) |

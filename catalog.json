@@ -1,8 +1,8 @@
 {
-  "snapshot_date": "2026-12-08",
+  "snapshot_date": "2026-12-09",
   "topics": 10,
   "companies": 8,
-  "notes": 105,
+  "notes": 106,
   "records": [
     {
       "title": "计算、存储与制造｜芯片如何形成可用算力",
@@ -617,6 +617,11 @@
     {
       "title": "播客笔记｜硅谷 101：AI 密码学真相、模型反监控伪装、Agentic Security 与人类认知自主权",
       "path": "notes/2026-12-08-sv101-ai-safety-cryptography-agentic-security.md",
+      "kind": "note"
+    },
+    {
+      "title": "播客笔记｜硅谷 101 探访淘宝双十一：AI 原生研发、平行仿真宇宙与 SRE Agent 运维 RSI",
+      "path": "notes/2026-12-09-sv101-taobao-ai-native-rd-sre-agent.md",
       "kind": "note"
     }
   ]
