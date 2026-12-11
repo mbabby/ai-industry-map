@@ -112,3 +112,5 @@
 | 播客笔记｜硅谷 101 探访淘宝双十一：AI 原生研发、平行仿真宇宙与 SRE Agent 运维 RSI | [阅读全文](2026-12-09-sv101-taobao-ai-native-rd-sre-agent.md) |
 | 综合研判｜《制高点》vs.《硅谷非共识》：AI 产业利润最终归算力模型，还是归“收费站”？ | [阅读全文](2026-12-11-commanding-heights-vs-compute-scarcity-synthesis.md) |
 | 播客笔记｜硅谷非共识 EP0：算力过剩伪命题、每瓦美元定价、开源闭源剪刀差与大厂 AI 基因 | [阅读全文](2026-12-11-sv-nonconsensus-ep0-compute-per-watt-anthropic.md) |
+| AI 经济效益实证｜2026-12-09：按案交付法律 AI、80 人盈利 1 亿 ARR 与 15 亿 Run-Rate 动态路由 | [阅读全文](2026-12-09-ai-economic-impact-evenup-retell-higgsfield.md) |
+| AI 经济效益实证｜2026-12-10：按佣分成 4 月千万 ARR、医生免费药企买单 3 亿 ARR 与按结果付费 4 亿 ARR | [阅读全文](2026-12-10-ai-economic-impact-moras-openevidence-sierra.md) |

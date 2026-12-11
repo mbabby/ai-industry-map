@@ -13,8 +13,11 @@
 | [Google / Alphabet](google-alphabet.md) | GOOGL | 芯片算力 · 模型研发 · 云与 Agent 闭环 | 唯一打通自研 TPU、云基建、前沿模型、Harness 治理与十亿级分发的全栈闭环玩家 | 9 篇 | 2026-12-03 |
 | [NVIDIA / 英伟达](nvidia.md) | NVDA | 计算、存储与制造 · 互连生态 | AI 训练与通用 GPU 算力绝对霸主，正面对 ASIC/TPU 分流与客户融资质量检验 | 10 篇 | 2026-12-04 |
 | [OpenAI](openai.md) | 未上市 | 模型研发 · C 端超级入口 · 自动化研究代理 | 全球第一 C 端 AI 国民级入口与前沿推理先驱，正处算力成本与商业模式重塑期 | 9 篇 | 2026-12-03 |
+| [OpenEvidence](openevidence.md) | 未上市 | 应用与行业交付 · 医疗临床 AI 与精准营销 | 对医生永久免费、靠权威医学版权与药企精准广告变现的超高人效医疗 AI 独角兽 | 1 篇 | 2026-12-11 |
 | [Oracle](oracle.md) | ORCL | 电力、数据中心与云 · 企业级数据库 | “存量核心账本多云收租（Database 23ai）× 高杠杆重资产 AI 算力基建（OCI）”混合体 | 3 篇 | 2026-12-03 |
 | [Palantir](palantir.md) | PLTR | 应用与行业交付 · Agent 本体与数据操作系统 | 企业级 AI 操作系统与本体论（Ontology）标杆，应用层业绩全面爆发龙头 | 1 篇 | 2026-12-03 |
+| [Retell AI](retell-ai.md) | 未上市 | 应用与行业交付 · 企业级 AI 语音交互基础设施 | 极小团队与极低融资撬动亿美元级盈利 ARR 的按分钟计费语音 Agent 平台 | 1 篇 | 2026-12-11 |
+| [Sierra](sierra.md) | 未上市 | 应用与行业交付 · 按结果付费企业级 AI Agent | 全球企业级 Outcome-based Pricing（按结果付费）AI 客服与业务代理标杆 | 1 篇 | 2026-12-11 |
 | [Snowflake](snowflake.md) | SNOW | Agent 与基础软件 · 数据底座 | 按消耗量计费（Consumption-based）的企业级 AI 数据云底座，湖库一体核心玩家 | 1 篇 | 2026-12-03 |
 
 ## 使用约定

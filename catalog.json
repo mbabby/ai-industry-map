@@ -1,8 +1,8 @@
 {
   "snapshot_date": "2026-12-11",
   "topics": 10,
-  "companies": 8,
-  "notes": 108,
+  "companies": 11,
+  "notes": 110,
   "records": [
     {
       "title": "计算、存储与制造｜芯片如何形成可用算力",
@@ -80,6 +80,11 @@
       "kind": "company"
     },
     {
+      "title": "公司雷达｜OpenEvidence",
+      "path": "companies/openevidence.md",
+      "kind": "company"
+    },
+    {
       "title": "公司雷达｜Oracle",
       "path": "companies/oracle.md",
       "kind": "company"
@@ -87,6 +92,16 @@
     {
       "title": "公司雷达｜Palantir",
       "path": "companies/palantir.md",
+      "kind": "company"
+    },
+    {
+      "title": "公司雷达｜Retell AI",
+      "path": "companies/retell-ai.md",
+      "kind": "company"
+    },
+    {
+      "title": "公司雷达｜Sierra",
+      "path": "companies/sierra.md",
       "kind": "company"
     },
     {
@@ -632,6 +647,16 @@
     {
       "title": "播客笔记｜硅谷非共识 EP0：算力过剩伪命题、每瓦美元定价、开源闭源剪刀差与大厂 AI 基因",
       "path": "notes/2026-12-11-sv-nonconsensus-ep0-compute-per-watt-anthropic.md",
+      "kind": "note"
+    },
+    {
+      "title": "AI 经济效益实证｜2026-12-09：按案交付法律 AI、80 人盈利 1 亿 ARR 与 15 亿 Run-Rate 动态路由",
+      "path": "notes/2026-12-09-ai-economic-impact-evenup-retell-higgsfield.md",
+      "kind": "note"
+    },
+    {
+      "title": "AI 经济效益实证｜2026-12-10：按佣分成 4 月千万 ARR、医生免费药企买单 3 亿 ARR 与按结果付费 4 亿 ARR",
+      "path": "notes/2026-12-10-ai-economic-impact-moras-openevidence-sierra.md",
       "kind": "note"
     }
   ]

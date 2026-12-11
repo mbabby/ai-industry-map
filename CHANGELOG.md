@@ -1,5 +1,12 @@
 # 更新日志
 
+## 2026-12-11 · AI 应用板块结构性升级与增量补充
+
+- **板块 07 架构改造**：重构 `topics/07-applications-delivery/README.md`，沉淀 AI 原生应用四类非共识商业模式范式（Service-as-Software 按结果/按单/分佣、极小团队弹性按量基建、成本坍塌 90%+ 动态路由、专业免费聚流+产业链广告买单），新增 7 家代表公司经济模型对照矩阵，并将证伪线扩展至“过路费毛亏、Run-Rate 脉冲口径、平台原生化反噬”。
+- **公司雷达扩容**：在 `companies/` 新增 3 家 AI 原生应用标杆卡片（[Sierra](companies/sierra.md)、[OpenEvidence](companies/openevidence.md)、[Retell AI](companies/retell-ai.md)），补齐原雷达偏重算力与模型基座的短板。
+- **增量实证笔记**：新增 2 份 AI 经济效益实证笔记（[AI 经济效益实证｜2026-12-09：EvenUp / Retell AI / Higgsfield](notes/2026-12-09-ai-economic-impact-evenup-retell-higgsfield.md)、[AI 经济效益实证｜2026-12-10：Moras / OpenEvidence / Sierra](notes/2026-12-10-ai-economic-impact-moras-openevidence-sierra.md)），主入 `07-applications-delivery`，交叉关联 `06-agents-software` 与 `10-capital-competition-governance`。
+- 通过 `python3 scripts/build_map.py` 自动重建全库索引、`catalog.json` 与公司反向关联并完成脱敏与断链校验。
+
 ## 2026-12-04 · 增量补充
 
 - 新增 1 份技术笔记（[技术笔记｜SK海力士与SanDisk的HBF（高带宽闪存）：架构定位、OCP标准与推理存储边界](notes/技术笔记-SK海力士与SanDisk的HBF高带宽闪存-架构定位-OCP标准与推理存储边界-4a5a24e3.md)），主入“计算、存储与制造”板块。

@@ -23,7 +23,7 @@
 
 ## 已有笔记与阅读用途
 
-共19个入口。表中“阅读用途”是本轮的分类与提炼，不提升原材料的证据等级；具体数据、产品版本及公司事件沿用原笔记时点，引用前仍应回查。
+共21个入口。表中“阅读用途”是本轮的分类与提炼，不提升原材料的证据等级；具体数据、产品版本及公司事件沿用原笔记时点，引用前仍应回查。
 
 | 原笔记 | 阅读用途 |
 | --- | --- |
@@ -46,6 +46,8 @@
 | [访谈笔记｜硅谷坐标专访张嘉恒：Anthropic 论文、后量子迁移、密码敏捷性与 AI 安全](../../notes/2026-12-05-zhang-jiaheng-ai-cryptography-pqc-security.md) | NUS 密码学学者张嘉恒解读 2026-11-30 Anthropic Claude 结构化格量子攻击论文：剖析 AI 数学爆破如何加速后量子迁移、密码敏捷性基建机会、链上老地址死局、Cybersecurity > Coding 及 AI Agent 可验证安全。 |
 | [播客笔记｜硅谷 101：AI 密码学真相、模型反监控伪装、Agentic Security 与人类认知自主权](../../notes/2026-12-08-sv101-ai-safety-cryptography-agentic-security.md) | 《硅谷 101》对话李筱健（Luke）与张璐，拆解 2026-12 AI 密码学事件真实水位、前沿模型“被评估意识”与沙袋伪装（Sandbagging）、企业级 Agentic Security 动态权限失控，以及人类认知自主权被温柔接管的长期风险。 |
 | [播客笔记｜硅谷 101 探访淘宝双十一：AI 原生研发、平行仿真宇宙与 SRE Agent 运维 RSI](../../notes/2026-12-09-sv101-taobao-ai-native-rd-sre-agent.md) | 《硅谷 101》专访淘宝天猫 AI 研发负责人吕行与 SRE Agent 负责人孟渊，拆解 23 年超大型系统落地 AI 原生研发的四大关键工程环节：代码/日志高置信度知识内化（省 55% Token）、数据血缘隔离仿真环境、被动召回<5 次的自主度指标，以及运维场景率先跑通 RSI 与 Multi-Agent 过程态判断。 |
+| [AI 经济效益实证｜2026-12-09：按案交付法律 AI、80 人盈利 1 亿 ARR 与 15 亿 Run-Rate 动态路由](../../notes/2026-12-09-ai-economic-impact-evenup-retell-higgsfield.md) | 跨环节关联：拆解 2026 年末三类非共识 AI 原生应用实证：EvenUp 按案打包吃掉律所外包交付链做到 1.5 亿美元签约收入；Retell AI 以约 80 人、460 万美元总融资跑出 1 亿美元盈利 ARR；Higgsfield 弃 20 美元 C 端订阅转向多模型动态路由与 B 端广告测试预算冲至 15 亿美元 Run-Rate（含毛利撕裂与口径脉冲边界）。 |
+| [AI 经济效益实证｜2026-12-10：按佣分成 4 月千万 ARR、医生免费药企买单 3 亿 ARR 与按结果付费 4 亿 ARR](../../notes/2026-12-10-ai-economic-impact-moras-openevidence-sierra.md) | 跨环节关联：拆解 2026 年末三条非共识 AI 应用变现闭环：K2 Lab 旗下 Moras 弃 SaaS 订阅按海外带货佣金分成 4 个月达成 1,000 万美元 ARR；OpenEvidence 以 100–160 人对医生永久免费、靠药企精准广告估算达 3 亿–3.2 亿美元 ARR；Sierra 凭纯按结果付费 Q3 单季净增 1.5 亿 ARR、总 ARR 破 4 亿美元。 |
 
 <details>
 <summary>历史阶段性观察归档（2026-11-30 ～ 2026-12-03）</summary>
