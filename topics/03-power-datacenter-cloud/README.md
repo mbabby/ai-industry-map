@@ -12,7 +12,7 @@
 
 ## 已有笔记与阅读用途
 
-共6个入口。表中“阅读用途”是本轮的分类与提炼，不提升原材料的证据等级；具体数据、产品版本及公司事件沿用原笔记时点，引用前仍应回查。
+共7个入口。表中“阅读用途”是本轮的分类与提炼，不提升原材料的证据等级；具体数据、产品版本及公司事件沿用原笔记时点，引用前仍应回查。
 
 | 原笔记 | 阅读用途 |
 | --- | --- |
@@ -22,6 +22,7 @@
 | [Neocloud 2026复核｜CoreWeave、Nebius与AI算力泡沫的新位置](../../notes/Neocloud-2026复核-CoreWeave-Nebius与AI算力泡沫的新位置-ab0fe5d2.md) | 以CoreWeave、Nebius研究算力云的融资、调度与残值。 |
 | [播客笔记｜硅谷101专访亚马逊CTO Werner Vogels：反FOMO、工程权衡与Vibe Coding真相](../../notes/播客笔记-硅谷101专访亚马逊CTO-Werner-Vogels-反FOMO-工程权衡与Vibe-Coding真相-e55016e3.md) | AWS 的 B2B 算力底座打法：自研芯片（Graviton/Trainium/Inferentia）的单位瓦特成本权衡、2200 亿 CapEx 与 Anthropic 5GW 合作（节目旁白口径）、以及 80% 存量 IT 尚未上云的长期视角。 |
 | [Oracle（ORCL）｜高杠杆 AI 算力基建 × 多云数据库 23ai 专项研究](../../notes/Oracle-ORCL-高杠杆AI算力基建与多云数据库23ai专项研究-16507748.md) | 传统数据库巨头切入 AI 算力云（OCI 6380–6640 亿 RPO vs -237 亿 FCF 与超千亿长债）及多云数据库 23ai 的交付与资产负债表压力样本。 |
+| [播客笔记｜硅谷非共识 EP0：算力过剩伪命题、每瓦美元定价、开源闭源剪刀差与大厂 AI 基因](../../notes/2026-12-11-sv-nonconsensus-ep0-compute-per-watt-anthropic.md) | 跨环节关联：《硅谷非共识 EP0》汇聚 Nebius、GMI Cloud 与 Gen 首席 AI 官等一线从业者：算力核心瓶颈已从芯片出货转向可用电力（$/Watt 分层定价），开源拿 70% Token 用量但闭源拿 95% 营收，纯卖 Token 缺乏切换成本，传统 Fortune 500 实质 AI 营收兑现仍存在明显时滞。 |
 
 ## 下一步知识缺口
 

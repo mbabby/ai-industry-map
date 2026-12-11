@@ -33,4 +33,5 @@ AWS 走务实的基础设施与工程治理路线：硬件层推进自研 Traini
 
 <!-- AUTO-BACKLINKS-START -->
 - [播客笔记｜硅谷101专访亚马逊CTO Werner Vogels：反FOMO、工程权衡与Vibe Coding真相](../notes/播客笔记-硅谷101专访亚马逊CTO-Werner-Vogels-反FOMO-工程权衡与Vibe-Coding真相-e55016e3.md)
+- [播客笔记｜硅谷非共识 EP0：算力过剩伪命题、每瓦美元定价、开源闭源剪刀差与大厂 AI 基因](../notes/2026-12-11-sv-nonconsensus-ep0-compute-per-watt-anthropic.md)
 <!-- AUTO-BACKLINKS-END -->
