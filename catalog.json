@@ -1,7 +1,7 @@
 {
   "snapshot_date": "2026-12-11",
   "topics": 10,
-  "companies": 11,
+  "companies": 16,
   "notes": 110,
   "records": [
     {
@@ -55,6 +55,11 @@
       "kind": "topic"
     },
     {
+      "title": "公司雷达｜阿里巴巴 / Alibaba",
+      "path": "companies/alibaba.md",
+      "kind": "company"
+    },
+    {
       "title": "公司雷达｜Amazon / AWS",
       "path": "companies/amazon-aws.md",
       "kind": "company"
@@ -62,6 +67,11 @@
     {
       "title": "公司雷达｜Anthropic",
       "path": "companies/anthropic.md",
+      "kind": "company"
+    },
+    {
+      "title": "公司雷达｜长鑫科技 / CXMT",
+      "path": "companies/cxmt.md",
       "kind": "company"
     },
     {
@@ -100,13 +110,28 @@
       "kind": "company"
     },
     {
+      "title": "公司雷达｜三星电子 / Samsung Electronics",
+      "path": "companies/samsung-electronics.md",
+      "kind": "company"
+    },
+    {
       "title": "公司雷达｜Sierra",
       "path": "companies/sierra.md",
       "kind": "company"
     },
     {
+      "title": "公司雷达｜SK 海力士 / SK Hynix",
+      "path": "companies/sk-hynix.md",
+      "kind": "company"
+    },
+    {
       "title": "公司雷达｜Snowflake",
       "path": "companies/snowflake.md",
+      "kind": "company"
+    },
+    {
+      "title": "公司雷达｜TSMC / 台积电",
+      "path": "companies/tsmc.md",
       "kind": "company"
     },
     {

@@ -1,5 +1,11 @@
 # 更新日志
 
+## 2026-12-11 · 升级为“投资与转型硬核研究底稿”架构 + 补齐中美算力/存储 5 大标的
+
+- **定位与闸门升级**：修订 `AGENTS.md` 与 `README.md`，明确本仓库服务于投资研究与产业/职业转型底稿，确立“Notion 宽进 → GitHub 严出”晋升闸门与双周/季度财报复盘节奏。
+- **核心判断与证伪追踪总表**：新建 [`docs/thesis-tracker.md`](docs/thesis-tracker.md)，集中沉淀 T1–T8 共 8 条跨产业链核心投资与商业命题、量化证伪阈值与季度复盘日志。
+- **公司雷达升级为连续季度斜率模板并补齐 5 大关键节点**：升级 `templates/company.md`（引入连续季度硬指标趋势表与商业转型可借鉴点），新增 5 家中美核心标的卡片（[TSMC](companies/tsmc.md)、[阿里巴巴](companies/alibaba.md)、[SK 海力士](companies/sk-hynix.md)、[三星电子](companies/samsung-electronics.md)、[长鑫科技](companies/cxmt.md)），补齐制造咽喉、存储双雄与国产算力/存储链。
+
 ## 2026-12-11 · AI 应用板块结构性升级与增量补充
 
 - **板块 07 架构改造**：重构 `topics/07-applications-delivery/README.md`，沉淀 AI 原生应用四类非共识商业模式范式（Service-as-Software 按结果/按单/分佣、极小团队弹性按量基建、成本坍塌 90%+ 动态路由、专业免费聚流+产业链广告买单），新增 7 家代表公司经济模型对照矩阵，并将证伪线扩展至“过路费毛亏、Run-Rate 脉冲口径、平台原生化反噬”。
