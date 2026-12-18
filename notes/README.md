@@ -114,3 +114,4 @@
 | 播客笔记｜硅谷非共识 EP0：算力过剩伪命题、每瓦美元定价、开源闭源剪刀差与大厂 AI 基因 | [阅读全文](2026-12-11-sv-nonconsensus-ep0-compute-per-watt-anthropic.md) |
 | AI 经济效益实证｜2026-12-09：按案交付法律 AI、80 人盈利 1 亿 ARR 与 15 亿 Run-Rate 动态路由 | [阅读全文](2026-12-09-ai-economic-impact-evenup-retell-higgsfield.md) |
 | AI 经济效益实证｜2026-12-10：按佣分成 4 月千万 ARR、医生免费药企买单 3 亿 ARR 与按结果付费 4 亿 ARR | [阅读全文](2026-12-10-ai-economic-impact-moras-openevidence-sierra.md) |
+| 播客笔记｜硅谷 101 直击 AWS re:Invent 2026：AI 利润率剪刀差、自研推理芯片、开源 Ergo 与 1 万亿基建倒计时 | [阅读全文](2026-12-18-sv101-aws-reinvent-2026-fullstack-ai-economics.md) |

@@ -49,4 +49,5 @@ NVIDIA 通过 GPU 硬件迭代、NVLink/高速互连与 CUDA 软件生态构建�
 - [研判笔记｜后量子加密（PQC）硬件换机潮证伪与 2026 年底半导体周期观察](../notes/2026-12-08-pqc-hardware-cycle-and-semiconductor-bottom-analysis.md)
 - [综合研判｜《制高点》vs.《硅谷非共识》：AI 产业利润最终归算力模型，还是归“收费站”？](../notes/2026-12-11-commanding-heights-vs-compute-scarcity-synthesis.md)
 - [播客笔记｜硅谷非共识 EP0：算力过剩伪命题、每瓦美元定价、开源闭源剪刀差与大厂 AI 基因](../notes/2026-12-11-sv-nonconsensus-ep0-compute-per-watt-anthropic.md)
+- [播客笔记｜硅谷 101 直击 AWS re:Invent 2026：AI 利润率剪刀差、自研推理芯片、开源 Ergo 与 1 万亿基建倒计时](../notes/2026-12-18-sv101-aws-reinvent-2026-fullstack-ai-economics.md)
 <!-- AUTO-BACKLINKS-END -->

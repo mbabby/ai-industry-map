@@ -12,7 +12,7 @@
 
 ## 已有笔记与阅读用途
 
-共7个入口。表中“阅读用途”是本轮的分类与提炼，不提升原材料的证据等级；具体数据、产品版本及公司事件沿用原笔记时点，引用前仍应回查。
+共8个入口。表中“阅读用途”是本轮的分类与提炼，不提升原材料的证据等级；具体数据、产品版本及公司事件沿用原笔记时点，引用前仍应回查。
 
 | 原笔记 | 阅读用途 |
 | --- | --- |
@@ -23,6 +23,7 @@
 | [播客笔记｜硅谷101专访亚马逊CTO Werner Vogels：反FOMO、工程权衡与Vibe Coding真相](../../notes/播客笔记-硅谷101专访亚马逊CTO-Werner-Vogels-反FOMO-工程权衡与Vibe-Coding真相-e55016e3.md) | AWS 的 B2B 算力底座打法：自研芯片（Graviton/Trainium/Inferentia）的单位瓦特成本权衡、2200 亿 CapEx 与 Anthropic 5GW 合作（节目旁白口径）、以及 80% 存量 IT 尚未上云的长期视角。 |
 | [Oracle（ORCL）｜高杠杆 AI 算力基建 × 多云数据库 23ai 专项研究](../../notes/Oracle-ORCL-高杠杆AI算力基建与多云数据库23ai专项研究-16507748.md) | 传统数据库巨头切入 AI 算力云（OCI 6380–6640 亿 RPO vs -237 亿 FCF 与超千亿长债）及多云数据库 23ai 的交付与资产负债表压力样本。 |
 | [播客笔记｜硅谷非共识 EP0：算力过剩伪命题、每瓦美元定价、开源闭源剪刀差与大厂 AI 基因](../../notes/2026-12-11-sv-nonconsensus-ep0-compute-per-watt-anthropic.md) | 跨环节关联：《硅谷非共识 EP0》汇聚 Nebius、GMI Cloud 与 Gen 首席 AI 官等一线从业者：算力核心瓶颈已从芯片出货转向可用电力（$/Watt 分层定价），开源拿 70% Token 用量但闭源拿 95% 营收，纯卖 Token 缺乏切换成本，传统 Fortune 500 实质 AI 营收兑现仍存在明显时滞。 |
+| [播客笔记｜硅谷 101 直击 AWS re:Invent 2026：AI 利润率剪刀差、自研推理芯片、开源 Ergo 与 1 万亿基建倒计时](../../notes/2026-12-18-sv101-aws-reinvent-2026-fullstack-ai-economics.md) | 《硅谷 101》直击 2026 AWS re:Invent：AWS 营收同比大增 39% 且积压订单达 5,780 亿美元，但 AI 业务营业利润率（22%）仅为传统云（41%）的一半致自由现金流转负；面对 1 万亿美元 AI 基建提前计价 Agent 落地的倒计时，AWS 以 Trainium 外售与 Trainium3SR 推理芯片、开放权重模型 Ergo、本地部署 AI Factories、Amazon Context 图谱及 Greenlight/Continuum 安全体系展开六层全栈突围。 |
 
 ## 下一步知识缺口
 
