@@ -23,7 +23,7 @@
 
 ## 已有笔记与阅读用途
 
-共22个入口。表中“阅读用途”是本轮的分类与提炼，不提升原材料的证据等级；具体数据、产品版本及公司事件沿用原笔记时点，引用前仍应回查。
+共23个入口。表中“阅读用途”是本轮的分类与提炼，不提升原材料的证据等级；具体数据、产品版本及公司事件沿用原笔记时点，引用前仍应回查。
 
 | 原笔记 | 阅读用途 |
 | --- | --- |
@@ -49,6 +49,7 @@
 | [AI 经济效益实证｜2026-12-09：按案交付法律 AI、80 人盈利 1 亿 ARR 与 15 亿 Run-Rate 动态路由](../../notes/2026-12-09-ai-economic-impact-evenup-retell-higgsfield.md) | 跨环节关联：拆解 2026 年末三类非共识 AI 原生应用实证：EvenUp 按案打包吃掉律所外包交付链做到 1.5 亿美元签约收入；Retell AI 以约 80 人、460 万美元总融资跑出 1 亿美元盈利 ARR；Higgsfield 弃 20 美元 C 端订阅转向多模型动态路由与 B 端广告测试预算冲至 15 亿美元 Run-Rate（含毛利撕裂与口径脉冲边界）。 |
 | [AI 经济效益实证｜2026-12-10：按佣分成 4 月千万 ARR、医生免费药企买单 3 亿 ARR 与按结果付费 4 亿 ARR](../../notes/2026-12-10-ai-economic-impact-moras-openevidence-sierra.md) | 跨环节关联：拆解 2026 年末三条非共识 AI 应用变现闭环：K2 Lab 旗下 Moras 弃 SaaS 订阅按海外带货佣金分成 4 个月达成 1,000 万美元 ARR；OpenEvidence 以 100–160 人对医生永久免费、靠药企精准广告估算达 3 亿–3.2 亿美元 ARR；Sierra 凭纯按结果付费 Q3 单季净增 1.5 亿 ARR、总 ARR 破 4 亿美元。 |
 | [播客笔记｜硅谷 101 直击 AWS re:Invent 2026：AI 利润率剪刀差、自研推理芯片、开源 Ergo 与 1 万亿基建倒计时](../../notes/2026-12-18-sv101-aws-reinvent-2026-fullstack-ai-economics.md) | 跨环节关联：《硅谷 101》直击 2026 AWS re:Invent：AWS 营收同比大增 39% 且积压订单达 5,780 亿美元，但 AI 业务营业利润率（22%）仅为传统云（41%）的一半致自由现金流转负；面对 1 万亿美元 AI 基建提前计价 Agent 落地的倒计时，AWS 以 Trainium 外售与 Trainium3SR 推理芯片、开放权重模型 Ergo、本地部署 AI Factories、Amazon Context 图谱及 Greenlight/Continuum 安全体系展开六层全栈突围。 |
+| [文章笔记｜Elad Gil《AI 10X in 2027》：三条平行时间线、弱 RSI、漏洞末日与线性摩擦校验](../../notes/2026-12-19-elad-gil-ai-10x-in-2027-three-timelines.md) | 硅谷投资人 Elad Gil 发表《AI 10X in 2027》：AI 核心能力指数级加速与社会线性普及之间的鸿沟将世界拉裂为 99% / 1% / 0.0001% 三条平行时间线，预判 2027 年将迎来弱递归自我改进（Weak RSI）、智能体群（Agent Swarms）、资本与劳动力等价及网络安全“漏洞末日（Vulnpocalypse）”；同时须以电力、企业硬护栏与线下履约等线性摩擦做反向校验。 |
 
 <details>
 <summary>历史阶段性观察归档（2026-11-30 ～ 2026-12-03）</summary>

@@ -1,8 +1,8 @@
 {
-  "snapshot_date": "2026-12-18",
+  "snapshot_date": "2026-12-20",
   "topics": 10,
   "companies": 16,
-  "notes": 111,
+  "notes": 112,
   "records": [
     {
       "title": "计算、存储与制造｜芯片如何形成可用算力",
@@ -687,6 +687,11 @@
     {
       "title": "播客笔记｜硅谷 101 直击 AWS re:Invent 2026：AI 利润率剪刀差、自研推理芯片、开源 Ergo 与 1 万亿基建倒计时",
       "path": "notes/2026-12-18-sv101-aws-reinvent-2026-fullstack-ai-economics.md",
+      "kind": "note"
+    },
+    {
+      "title": "文章笔记｜Elad Gil《AI 10X in 2027》：三条平行时间线、弱 RSI、漏洞末日与线性摩擦校验",
+      "path": "notes/2026-12-19-elad-gil-ai-10x-in-2027-three-timelines.md",
       "kind": "note"
     }
   ]

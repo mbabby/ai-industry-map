@@ -49,4 +49,5 @@ Anthropic 避开了低付费 C 端流量战，精准切走**高毛利企业级�
 - [综合研判｜《制高点》vs.《硅谷非共识》：AI 产业利润最终归算力模型，还是归“收费站”？](../notes/2026-12-11-commanding-heights-vs-compute-scarcity-synthesis.md)
 - [播客笔记｜硅谷非共识 EP0：算力过剩伪命题、每瓦美元定价、开源闭源剪刀差与大厂 AI 基因](../notes/2026-12-11-sv-nonconsensus-ep0-compute-per-watt-anthropic.md)
 - [播客笔记｜硅谷 101 直击 AWS re:Invent 2026：AI 利润率剪刀差、自研推理芯片、开源 Ergo 与 1 万亿基建倒计时](../notes/2026-12-18-sv101-aws-reinvent-2026-fullstack-ai-economics.md)
+- [文章笔记｜Elad Gil《AI 10X in 2027》：三条平行时间线、弱 RSI、漏洞末日与线性摩擦校验](../notes/2026-12-19-elad-gil-ai-10x-in-2027-three-timelines.md)
 <!-- AUTO-BACKLINKS-END -->
