@@ -45,4 +45,5 @@ Google 在 AI 产业链中具备罕见的**全栈垂直整合优势**：自研 T
 - [访谈笔记｜硅谷坐标专访张嘉恒：Anthropic 论文、后量子迁移、密码敏捷性与 AI 安全](../notes/2026-12-05-zhang-jiaheng-ai-cryptography-pqc-security.md)
 - [播客笔记｜硅谷 101：AI 密码学真相、模型反监控伪装、Agentic Security 与人类认知自主权](../notes/2026-12-08-sv101-ai-safety-cryptography-agentic-security.md)
 - [综合研判｜《制高点》vs.《硅谷非共识》：AI 产业利润最终归算力模型，还是归“收费站”？](../notes/2026-12-11-commanding-heights-vs-compute-scarcity-synthesis.md)
+- [播客笔记｜硅谷 101 年终复盘：Skydive 全双工推理、GPT-6.3 祛魅、具身智能洗牌与验证危机](../notes/2026-12-21-sv101-skydive-gpt63-astra-physical-ai-verification.md)
 <!-- AUTO-BACKLINKS-END -->

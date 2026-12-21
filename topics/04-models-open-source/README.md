@@ -23,7 +23,7 @@
 
 ## 已有笔记与阅读用途
 
-共19个入口。表中“阅读用途”是本轮的分类与提炼，不提升原材料的证据等级；具体数据、产品版本及公司事件沿用原笔记时点，引用前仍应回查。
+共20个入口。表中“阅读用途”是本轮的分类与提炼，不提升原材料的证据等级；具体数据、产品版本及公司事件沿用原笔记时点，引用前仍应回查。
 
 | 原笔记 | 阅读用途 |
 | --- | --- |
@@ -46,6 +46,7 @@
 | [播客笔记｜硅谷非共识 EP0：算力过剩伪命题、每瓦美元定价、开源闭源剪刀差与大厂 AI 基因](../../notes/2026-12-11-sv-nonconsensus-ep0-compute-per-watt-anthropic.md) | 跨环节关联：《硅谷非共识 EP0》汇聚 Nebius、GMI Cloud 与 Gen 首席 AI 官等一线从业者：算力核心瓶颈已从芯片出货转向可用电力（$/Watt 分层定价），开源拿 70% Token 用量但闭源拿 95% 营收，纯卖 Token 缺乏切换成本，传统 Fortune 500 实质 AI 营收兑现仍存在明显时滞。 |
 | [播客笔记｜硅谷 101 直击 AWS re:Invent 2026：AI 利润率剪刀差、自研推理芯片、开源 Ergo 与 1 万亿基建倒计时](../../notes/2026-12-18-sv101-aws-reinvent-2026-fullstack-ai-economics.md) | 跨环节关联：《硅谷 101》直击 2026 AWS re:Invent：AWS 营收同比大增 39% 且积压订单达 5,780 亿美元，但 AI 业务营业利润率（22%）仅为传统云（41%）的一半致自由现金流转负；面对 1 万亿美元 AI 基建提前计价 Agent 落地的倒计时，AWS 以 Trainium 外售与 Trainium3SR 推理芯片、开放权重模型 Ergo、本地部署 AI Factories、Amazon Context 图谱及 Greenlight/Continuum 安全体系展开六层全栈突围。 |
 | [文章笔记｜Elad Gil《AI 10X in 2027》：三条平行时间线、弱 RSI、漏洞末日与线性摩擦校验](../../notes/2026-12-19-elad-gil-ai-10x-in-2027-three-timelines.md) | 跨环节关联：硅谷投资人 Elad Gil 发表《AI 10X in 2027》：AI 核心能力指数级加速与社会线性普及之间的鸿沟将世界拉裂为 99% / 1% / 0.0001% 三条平行时间线，预判 2027 年将迎来弱递归自我改进（Weak RSI）、智能体群（Agent Swarms）、资本与劳动力等价及网络安全“漏洞末日（Vulnpocalypse）”；同时须以电力、企业硬护栏与线下履约等线性摩擦做反向校验。 |
+| [播客笔记｜硅谷 101 年终复盘：Skydive 全双工推理、GPT-6.3 祛魅、具身智能洗牌与验证危机](../../notes/2026-12-21-sv101-skydive-gpt63-astra-physical-ai-verification.md) | 跨环节关联：《硅谷 101》年终对谈（黄东旭 × Henry Yin）拆解 OpenAI Skydive（17–26 倍提速的全双工流式 Computer Use）与 GPT-6.3 Astra，揭示通用多模态大模型+编程正重塑具身智能（OpenAI 解散专门机器人模型团队）、将 To B 广告制作成本压低 90%，同时剖析验证危机催生的 AI 保险构想、OpenAI 1.25 万亿美元估值下的 To B 转向、DeepSeek V4 家用开源价值与 AI 网安攻防分歧。 |
 
 <details>
 <summary>历史阶段性观察归档（2026-11-30 ～ 2026-12-03）</summary>
