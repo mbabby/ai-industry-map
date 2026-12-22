@@ -49,7 +49,7 @@
 
 ## 已有笔记与阅读用途
 
-共14个入口。表中“阅读用途”是本轮的分类与提炼，不提升原材料的证据等级；具体数据、产品版本及公司事件沿用原笔记时点，引用前仍应回查。
+共15个入口。表中“阅读用途”是本轮的分类与提炼，不提升原材料的证据等级；具体数据、产品版本及公司事件沿用原笔记时点，引用前仍应回查。
 
 | 原笔记 | 阅读用途 |
 | --- | --- |
@@ -67,6 +67,7 @@
 | [AI 经济效益实证｜2026-12-09：按案交付法律 AI、80 人盈利 1 亿 ARR 与 15 亿 Run-Rate 动态路由](../../notes/2026-12-09-ai-economic-impact-evenup-retell-higgsfield.md) | 拆解 2026 年末三类非共识 AI 原生应用实证：EvenUp 按案打包吃掉律所外包交付链做到 1.5 亿美元签约收入；Retell AI 以约 80 人、460 万美元总融资跑出 1 亿美元盈利 ARR；Higgsfield 弃 20 美元 C 端订阅转向多模型动态路由与 B 端广告测试预算冲至 15 亿美元 Run-Rate（含毛利撕裂与口径脉冲边界）。 |
 | [AI 经济效益实证｜2026-12-10：按佣分成 4 月千万 ARR、医生免费药企买单 3 亿 ARR 与按结果付费 4 亿 ARR](../../notes/2026-12-10-ai-economic-impact-moras-openevidence-sierra.md) | 拆解 2026 年末三条非共识 AI 应用变现闭环：K2 Lab 旗下 Moras 弃 SaaS 订阅按海外带货佣金分成 4 个月达成 1,000 万美元 ARR；OpenEvidence 以 100–160 人对医生永久免费、靠药企精准广告估算达 3 亿–3.2 亿美元 ARR；Sierra 凭纯按结果付费 Q3 单季净增 1.5 亿 ARR、总 ARR 破 4 亿美元。 |
 | [播客笔记｜硅谷 101 年终复盘：Skydive 全双工推理、GPT-6.3 祛魅、具身智能洗牌与验证危机](../../notes/2026-12-21-sv101-skydive-gpt63-astra-physical-ai-verification.md) | 跨环节关联：《硅谷 101》年终对谈（黄东旭 × Henry Yin）拆解 OpenAI Skydive（17–26 倍提速的全双工流式 Computer Use）与 GPT-6.3 Astra，揭示通用多模态大模型+编程正重塑具身智能（OpenAI 解散专门机器人模型团队）、将 To B 广告制作成本压低 90%，同时剖析验证危机催生的 AI 保险构想、OpenAI 1.25 万亿美元估值下的 To B 转向、DeepSeek V4 家用开源价值与 AI 网安攻防分歧。 |
+| [文章笔记｜戴雨森《Super Input》：超级输入、持续实时智能注意力与心智理论](../../notes/2026-12-21-yusen-dai-super-input-minimal-output-ai-apps.md) | 戴雨森发表《Super Input：下一代 AI 超级应用的机会》：大模型输出能力正走向同质化与通缩，下一代 AI 应用壁垒将转向“Super Input，Minimal Output”，以持续实时智能注意力（全双工实时感知）与第一人称心智理论（识别长程多因素汇聚与负向 Trigger）为两大基石；但纯软件层面临隐私权限墙、OS 巨头垄断与 Minimal Output 续费悖论三大挑战。 |
 
 ## 下一步知识缺口
 

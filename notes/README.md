@@ -117,3 +117,4 @@
 | 播客笔记｜硅谷 101 直击 AWS re:Invent 2026：AI 利润率剪刀差、自研推理芯片、开源 Ergo 与 1 万亿基建倒计时 | [阅读全文](2026-12-18-sv101-aws-reinvent-2026-fullstack-ai-economics.md) |
 | 文章笔记｜Elad Gil《AI 10X in 2027》：三条平行时间线、弱 RSI、漏洞末日与线性摩擦校验 | [阅读全文](2026-12-19-elad-gil-ai-10x-in-2027-three-timelines.md) |
 | 播客笔记｜硅谷 101 年终复盘：Skydive 全双工推理、GPT-6.3 祛魅、具身智能洗牌与验证危机 | [阅读全文](2026-12-21-sv101-skydive-gpt63-astra-physical-ai-verification.md) |
+| 文章笔记｜戴雨森《Super Input》：超级输入、持续实时智能注意力与心智理论 | [阅读全文](2026-12-21-yusen-dai-super-input-minimal-output-ai-apps.md) |
